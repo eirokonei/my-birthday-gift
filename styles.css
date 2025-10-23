@@ -1,0 +1,76 @@
+body {
+    font-family: "Happy Monkey", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    /* background: #a2d2ff; */
+    color: #ffffff;
+    text-align: center;
+    background: linear-gradient(#a2d2ff, #EFB0C9);
+}
+#img-round
+{
+    border: 6px solid #EFB0C9;
+    border-radius: 50%;
+    width: 150px;
+}
+.img-gift{
+    background-image: url("images/gift-cover.jpg");
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    border: 6px solid white;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+#img-gift-happy:hover{
+    background-image: url(images/happy.gif);
+}
+#img-gift-hot:hover{
+    background-image: url(images/hot.gif);
+}
+#img-gift-awesome:hover{
+    background-image: url(images/awesome.gif);
+}
+#img-gift-badass:hover{
+    background-image: url(images/bad.gif);
+}
+#img-gift-cheers{
+    height: 200px;
+    width: 400px;
+}
+#img-gift-cheers:hover{
+    background-image: url(images/cheers.gif);
+}
+h1, h2, h3, h4, p {
+    text-shadow: 0px 0px 2px black;
+}
+#bday-age{
+    background-color: #EFB0C9;
+    padding: 5px;
+    margin-bottom: 0;
+    border-radius: 5px;
+}
+#bday-date{
+    margin-top: 5px;
+    background-color: #EFB0C9;
+    padding: 5px;
+    border-radius: 5px;
+}
+#header{
+    
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    /* text-align: center; */
+}
+a{
+    padding: 20px 0 20px 0;
+    text-decoration: none;
+    color: black;
+    font-style: italic;
+    width: 400px;
+}
+#link{
+    border-bottom: 1px solid black;
+}
